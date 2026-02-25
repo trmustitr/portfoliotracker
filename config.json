@@ -1,0 +1,21 @@
+{
+  "portfolio_name": "my_portfolio",
+  "initial_investment": 10000000,
+  "default_date_range_days": 365,
+  "stocks": {
+    "AAPL": 20,
+    "MSFT": 20,
+    "GOOGL": 20,
+    "TSLA": 20,
+    "AMZN": 20
+  },
+  "visualizations": {
+    "theme": "default",
+    "dpi": 300,
+    "save_charts": true
+  },
+  "exports": {
+    "format": "csv",
+    "include_calculations": true
+  }
+}
